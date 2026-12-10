@@ -1,0 +1,2 @@
+"good work" : "happy"
+"not a good initative" : "sad"
